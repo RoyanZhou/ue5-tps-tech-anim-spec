@@ -1,0 +1,357 @@
+{
+  "schema_version": "1.0",
+  "project": "UE5 TPS Technical Animation",
+  "target_ue_version": "5.6",
+  "default_profile": "PROFILE_DEFAULT",
+  "audience_zones": {
+    "ai": [
+      "ai/"
+    ],
+    "human": [
+      "README.md",
+      "human/"
+    ]
+  },
+  "quick_load_paths": {
+    "protocol": "ai/00_execution_protocol.md",
+    "assets": "ai/assets.json",
+    "full_spec": "ai/FULL_SPEC.md"
+  },
+  "profiles": {
+    "PROFILE_DEFAULT": {
+      "character": "Quinn",
+      "optional": false,
+      "bindings": {
+        "CHAR_NAME": "Quinn",
+        "CHAR_ROOT": "/Game/Workshop/Characters/Quinn",
+        "SKEL_MESH": "/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple",
+        "SKELETON": "/Game/Characters/Mannequins/Meshes/SK_Mannequin",
+        "ABP_ASSET": "/Game/Workshop/Characters/Quinn/ABP_Player",
+        "ANIM_ROOT": "/Game/Workshop/Characters/Quinn/Animation",
+        "MONTAGE_ROOT": "/Game/Workshop/Characters/Quinn/Animation/Montage",
+        "AO_ASSET": "/Game/Workshop/Characters/Quinn/Animation/AO/AO_Ironsights",
+        "BONE_UPPER_BODY": "spine_01",
+        "BONE_WEAPON_R": "hand_r",
+        "BONE_WEAPON_L": "hand_l",
+        "WEAPON_ROOT": "/Game/Workshop/Characters/Quinn/Weapons",
+        "BLADE_MATERIAL": "/Game/Workshop/Characters/Quinn/Weapons/Materials/M_BladeFallback",
+        "JUMP_ROOT": "/Game/Characters/Mannequins/Anims/Rifle/Jump",
+        "ROLL_SEQUENCE": "/Game/Workshop/Characters/Quinn/Animation/A_Roll_IdleFwd",
+        "ROLL_MONTAGE": "/Game/Workshop/Characters/Quinn/Animation/Montage/AM_Roll_IdleFwd",
+        "FIRE_SEQ": "/Game/Workshop/Characters/Quinn/Animation/Fire_Rifle_Ironsights",
+        "RELOAD_SEQ": "/Game/Workshop/Characters/Quinn/Animation/Reload_Rifle_Ironsights",
+        "RIFLE_IDLE_SEQ": "/Game/Workshop/Characters/Quinn/Animation/Idle_Rifle_Ironsights"
+      }
+    },
+    "PROFILE_NYRA": {
+      "character": "Nyra",
+      "optional": true,
+      "bindings": {
+        "CHAR_NAME": "Nyra",
+        "CHAR_ROOT": "/Game/Workshop/Characters/Nyra",
+        "SKEL_MESH": "/Game/Workshop/Characters/Nyra/nyra_skeletalmesh",
+        "SKELETON": "/Game/Workshop/Characters/Nyra/nyra_skeletalmesh_Skeleton",
+        "ABP_ASSET": "/Game/Workshop/Characters/Nyra/Animation/ABP_Nyra",
+        "ANIM_ROOT": "/Game/Workshop/Characters/Nyra/Animation",
+        "MONTAGE_ROOT": "/Game/Workshop/Characters/Nyra/Animation/Montage",
+        "AO_ASSET": "/Game/Workshop/Characters/Nyra/Animation/AO/AO_Ironsights",
+        "BONE_UPPER_BODY": "C_spineC_BIND_jnt",
+        "BONE_WEAPON_R": "R_palm_BIND_jnt",
+        "BONE_WEAPON_L": "L_palm_BIND_jnt",
+        "WEAPON_ROOT": "/Game/Workshop/Characters/Nyra/Weapons",
+        "BLADE_MATERIAL": "/Game/Workshop/Characters/Nyra/Material/MI_NyraBody",
+        "JUMP_ROOT": "/Game/Workshop/Characters/Nyra/Animation/Jump",
+        "ROLL_SEQUENCE": "/Game/Workshop/Characters/Nyra/Animation/A_Roll_IdleFwd",
+        "ROLL_MONTAGE": "/Game/Workshop/Characters/Nyra/Animation/Montage/AM_Roll_IdleFwd",
+        "FIRE_SEQ": "/Game/Workshop/Characters/Nyra/Animation/Fire_Rifle_Ironsights",
+        "RELOAD_SEQ": "/Game/Workshop/Characters/Nyra/Animation/Reload_Rifle_Ironsights",
+        "RIFLE_IDLE_SEQ": "/Game/Workshop/Characters/Nyra/Animation/Idle_Rifle_Ironsights",
+        "PHYSICS_ASSET": "/Game/Workshop/Characters/Nyra/nyra_skeletalmesh_Physics",
+        "SECONDARY_ANCHOR_BONE": "C_head_BIND_jnt",
+        "SECONDARY_BONES": [
+          "L_hairRibbonA_BIND_jnt",
+          "L_hairRibbonB_BIND_jnt",
+          "L_hairRibbonC_BIND_jnt",
+          "L_hairRibbonD_BIND_jnt",
+          "R_hairRibbonA_BIND_jnt",
+          "R_hairRibbonB_BIND_jnt",
+          "R_hairRibbonC_BIND_jnt",
+          "R_hairRibbonD_BIND_jnt",
+          "R_hairRibbonE_BIND_jnt"
+        ],
+        "SECONDARY_OVERRIDE_PHYSICS_ASSET": "/Game/Workshop/Characters/Nyra/nyra_skeletalmesh_SecondaryOverride_Physics",
+        "CLOTH_LOD": 0,
+        "CLOTH_SECTION": 4
+      }
+    }
+  },
+  "modules": [
+    {
+      "id": "CORE01",
+      "title": "Project and character base",
+      "path": "ai/core/CORE01_project_and_character_base.md",
+      "required": true,
+      "depends_on": [],
+      "source_episodes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "provides_summary": "UE project, level, game mode, player controller and profile-bound character components.",
+      "approx_lines": 71,
+      "approx_bytes": 7082
+    },
+    {
+      "id": "CORE02",
+      "title": "Enhanced Input and movement",
+      "path": "ai/core/CORE02_enhanced_input_and_movement.md",
+      "required": true,
+      "depends_on": [
+        "CORE01"
+      ],
+      "source_episodes": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        14
+      ],
+      "provides_summary": "Enhanced Input mappings, movement, jump, sprint, aim and extension hooks.",
+      "approx_lines": 160,
+      "approx_bytes": 8301
+    },
+    {
+      "id": "CORE03",
+      "title": "Animation Blueprint, locomotion and jump",
+      "path": "ai/core/CORE03_anim_bp_locomotion_and_jump.md",
+      "required": true,
+      "depends_on": [
+        "CORE01",
+        "CORE02"
+      ],
+      "source_episodes": [
+        4,
+        8
+      ],
+      "provides_summary": "Animation Blueprint, rifle and jump clips, locomotion BlendSpace, state machine and pose cache.",
+      "approx_lines": 289,
+      "approx_bytes": 13967
+    },
+    {
+      "id": "CORE04",
+      "title": "Aim Offset and strafe",
+      "path": "ai/core/CORE04_aim_offset_and_strafe.md",
+      "required": true,
+      "depends_on": [
+        "CORE02",
+        "CORE03"
+      ],
+      "source_episodes": [
+        5,
+        8,
+        12,
+        14
+      ],
+      "provides_summary": "Nine aim poses, Aim Offset, aim cache and strafe orientation.",
+      "approx_lines": 129,
+      "approx_bytes": 6701
+    },
+    {
+      "id": "CORE05",
+      "title": "Root-motion dodge",
+      "path": "ai/core/CORE05_root_motion_dodge.md",
+      "required": true,
+      "depends_on": [
+        "CORE01",
+        "CORE02",
+        "CORE04"
+      ],
+      "source_episodes": [
+        6,
+        14
+      ],
+      "provides_summary": "Full-body slot, roll montage, dodge lock, steering notify and montage-request component.",
+      "approx_lines": 206,
+      "approx_bytes": 11641
+    },
+    {
+      "id": "CORE06",
+      "title": "Melee combo system",
+      "path": "ai/core/CORE06_melee_combo_system.md",
+      "required": true,
+      "depends_on": [
+        "CORE01",
+        "CORE02",
+        "CORE05"
+      ],
+      "source_episodes": [
+        7,
+        8,
+        14
+      ],
+      "provides_summary": "Melee clips, light and heavy montages, combo-window notify, routing and prop hooks.",
+      "approx_lines": 147,
+      "approx_bytes": 12183
+    },
+    {
+      "id": "CORE07",
+      "title": "Upper-body firing and reloading",
+      "path": "ai/core/CORE07_upperbody_firing_and_reloading.md",
+      "required": true,
+      "depends_on": [
+        "CORE02",
+        "CORE03",
+        "CORE04",
+        "CORE05",
+        "CORE06"
+      ],
+      "source_episodes": [
+        12,
+        14
+      ],
+      "provides_summary": "Upper-body slot, additive fire and reload montages, and rifle state routes.",
+      "approx_lines": 119,
+      "approx_bytes": 8552
+    },
+    {
+      "id": "CORE08",
+      "title": "Weapon sockets and props",
+      "path": "ai/core/CORE08_weapon_sockets_and_props.md",
+      "required": true,
+      "depends_on": [
+        "CORE01",
+        "CORE06"
+      ],
+      "source_episodes": [
+        13,
+        14
+      ],
+      "provides_summary": "Weapon meshes and materials, skeleton sockets and prop visibility switching.",
+      "approx_lines": 133,
+      "approx_bytes": 7889
+    },
+    {
+      "id": "CORE09",
+      "title": "State arbitration and PIE verification",
+      "path": "ai/core/CORE09_state_arbitration_and_pie_verification.md",
+      "required": true,
+      "depends_on": [
+        "CORE02",
+        "CORE04",
+        "CORE05",
+        "CORE06",
+        "CORE07",
+        "CORE08"
+      ],
+      "source_episodes": [
+        12,
+        13,
+        14
+      ],
+      "provides_summary": "Final input and state arbitration, cleanup and end-to-end PIE checks.",
+      "approx_lines": 130,
+      "approx_bytes": 15281
+    },
+    {
+      "id": "OPT01",
+      "title": "Character Swap and IK Retargeting",
+      "path": "ai/optional/OPT01_character_swap_ik_retargeting.md",
+      "required": false,
+      "depends_on": [
+        "CORE01"
+      ],
+      "source_episodes": [
+        9,
+        12,
+        13,
+        14
+      ],
+      "provides_summary": "Nyra profile adapter, source and target IK rigs, retargeter and remapped animation assets.",
+      "approx_lines": 703,
+      "approx_bytes": 46437
+    },
+    {
+      "id": "OPT02",
+      "title": "Physics Asset",
+      "path": "ai/optional/OPT02_physics_asset.md",
+      "required": false,
+      "depends_on": [
+        "CORE01"
+      ],
+      "source_episodes": [
+        10
+      ],
+      "provides_summary": "Target Physics Asset with fitted bodies and constraints. PROFILE_NYRA also requires OPT01.",
+      "approx_lines": 167,
+      "approx_bytes": 12043
+    },
+    {
+      "id": "OPT03",
+      "title": "Selective Rigid Bodies and Chaos Cloth",
+      "path": "ai/optional/OPT03_rigid_bodies_and_cloth.md",
+      "required": false,
+      "depends_on": [
+        "OPT02"
+      ],
+      "source_episodes": [
+        11
+      ],
+      "provides_summary": "Selective secondary rigid bodies and Chaos Cloth. The AnimGraph driver also requires CORE05.",
+      "approx_lines": 264,
+      "approx_bytes": 18298
+    }
+  ],
+  "execution_presets": {
+    "core_tps_quinn": {
+      "profile": "PROFILE_DEFAULT",
+      "modules": [
+        "CORE01",
+        "CORE02",
+        "CORE03",
+        "CORE04",
+        "CORE05",
+        "CORE06",
+        "CORE07",
+        "CORE08",
+        "CORE09"
+      ]
+    },
+    "full_course_nyra": {
+      "profile": "PROFILE_NYRA",
+      "modules": [
+        "CORE01",
+        "CORE02",
+        "CORE03",
+        "CORE04",
+        "CORE05",
+        "CORE06",
+        "CORE07",
+        "CORE08",
+        "CORE09",
+        "OPT01",
+        "OPT02",
+        "OPT03"
+      ],
+      "phases": [
+        {
+          "profile": "PROFILE_DEFAULT",
+          "first_module": "CORE01",
+          "last_module": "CORE09"
+        },
+        {
+          "profile": "PROFILE_NYRA",
+          "first_module": "OPT01",
+          "last_module": "OPT03"
+        }
+      ],
+      "module_options": {
+        "OPT03": {
+          "rigid_driver": "component_begin_play"
+        }
+      }
+    }
+  }
+}

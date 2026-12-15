@@ -1,0 +1,2379 @@
+{
+  "assets": [
+    {
+      "id": "core.anim.ability_e",
+      "name": "Ability_E",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/Countess/Ability_E",
+      "source": "/Game/ParagonCountess/Characters/Heroes/Countess/Animations/Ability_E retargeted in CORE06",
+      "optional": false,
+      "used_by": [
+        "CORE06"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": true,
+        "additive": "No additive",
+        "loop": false,
+        "reference_length_30fps_frames": 35,
+        "requirement": "heavy_2 moving finisher ending in recovery. Keep the montage-relative combo windows inside their assigned sections."
+      }
+    },
+    {
+      "id": "core.anim.ability_q",
+      "name": "Ability_Q",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/Countess/Ability_Q",
+      "source": "/Game/ParagonCountess/Characters/Heroes/Countess/Animations/Ability_Q retargeted in CORE06",
+      "optional": false,
+      "used_by": [
+        "CORE06"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": true,
+        "additive": "No additive",
+        "loop": false,
+        "reference_length_30fps_frames": 29,
+        "requirement": "heavy_1 moving strike, with directional forward root track. Keep the montage-relative combo windows inside their assigned sections."
+      }
+    },
+    {
+      "id": "core.anim.ability_rmb",
+      "name": "Ability_RMB",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/Countess/Ability_RMB",
+      "source": "/Game/ParagonCountess/Characters/Heroes/Countess/Animations/Ability_RMB retargeted in CORE06",
+      "optional": false,
+      "used_by": [
+        "CORE06"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "No additive",
+        "loop": false,
+        "reference_length_30fps_frames": 40,
+        "requirement": "light_3 finisher and recovery. Keep the montage-relative combo windows inside their assigned sections."
+      }
+    },
+    {
+      "id": "core.anim.aim_c",
+      "name": "Aim_Ironsights_C",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Ironsights_C",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Space_Ironsights sliced in CORE04",
+      "optional": false,
+      "used_by": [
+        "CORE04"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "Mesh Space",
+        "base_pose": "/Game/Workshop/Characters/Quinn/Animation/Idle_Rifle_Ironsights",
+        "base_frame": 0,
+        "source_frame_30fps": 0,
+        "requirement": "One sampled frame, static pose at yaw 0 and pitch 0 degrees. Preserve shoulder and grip alignment against base."
+      }
+    },
+    {
+      "id": "core.anim.aim_cd",
+      "name": "Aim_Ironsights_CD",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Ironsights_CD",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Space_Ironsights sliced in CORE04",
+      "optional": false,
+      "used_by": [
+        "CORE04"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "Mesh Space",
+        "base_pose": "/Game/Workshop/Characters/Quinn/Animation/Idle_Rifle_Ironsights",
+        "base_frame": 0,
+        "source_frame_30fps": 20,
+        "requirement": "One sampled frame, static pose at yaw 0 and pitch -90 degrees. Preserve shoulder and grip alignment against base."
+      }
+    },
+    {
+      "id": "core.anim.aim_cu",
+      "name": "Aim_Ironsights_CU",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Ironsights_CU",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Space_Ironsights sliced in CORE04",
+      "optional": false,
+      "used_by": [
+        "CORE04"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "Mesh Space",
+        "base_pose": "/Game/Workshop/Characters/Quinn/Animation/Idle_Rifle_Ironsights",
+        "base_frame": 0,
+        "source_frame_30fps": 10,
+        "requirement": "One sampled frame, static pose at yaw 0 and pitch 90 degrees. Preserve shoulder and grip alignment against base."
+      }
+    },
+    {
+      "id": "core.anim.aim_lc",
+      "name": "Aim_Ironsights_LC",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Ironsights_LC",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Space_Ironsights sliced in CORE04",
+      "optional": false,
+      "used_by": [
+        "CORE04"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "Mesh Space",
+        "base_pose": "/Game/Workshop/Characters/Quinn/Animation/Idle_Rifle_Ironsights",
+        "base_frame": 0,
+        "source_frame_30fps": 30,
+        "requirement": "One sampled frame, static pose at yaw -90 and pitch 0 degrees. Preserve shoulder and grip alignment against base."
+      }
+    },
+    {
+      "id": "core.anim.aim_ld",
+      "name": "Aim_Ironsights_LD",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Ironsights_LD",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Space_Ironsights sliced in CORE04",
+      "optional": false,
+      "used_by": [
+        "CORE04"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "Mesh Space",
+        "base_pose": "/Game/Workshop/Characters/Quinn/Animation/Idle_Rifle_Ironsights",
+        "base_frame": 0,
+        "source_frame_30fps": 50,
+        "requirement": "One sampled frame, static pose at yaw -90 and pitch -90 degrees. Preserve shoulder and grip alignment against base."
+      }
+    },
+    {
+      "id": "core.anim.aim_lu",
+      "name": "Aim_Ironsights_LU",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Ironsights_LU",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Space_Ironsights sliced in CORE04",
+      "optional": false,
+      "used_by": [
+        "CORE04"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "Mesh Space",
+        "base_pose": "/Game/Workshop/Characters/Quinn/Animation/Idle_Rifle_Ironsights",
+        "base_frame": 0,
+        "source_frame_30fps": 40,
+        "requirement": "One sampled frame, static pose at yaw -90 and pitch 90 degrees. Preserve shoulder and grip alignment against base."
+      }
+    },
+    {
+      "id": "core.anim.aim_offset",
+      "name": "AO_Ironsights",
+      "category": "aim_offset_2d",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/AO/AO_Ironsights",
+      "source": "Authored in CORE04 from nine aim poses",
+      "optional": false,
+      "used_by": [
+        "CORE04",
+        "CORE07",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "additive": "Mesh Space samples",
+        "base_pose": "/Game/Workshop/Characters/Quinn/Animation/Idle_Rifle_Ironsights",
+        "base_frame": 0,
+        "requirement": "Yaw and pitch [-90,90], 3x3 signed pose grid, preview on silhouette-matched rifle idle."
+      }
+    },
+    {
+      "id": "core.anim.aim_rc",
+      "name": "Aim_Ironsights_RC",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Ironsights_RC",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Space_Ironsights sliced in CORE04",
+      "optional": false,
+      "used_by": [
+        "CORE04"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "Mesh Space",
+        "base_pose": "/Game/Workshop/Characters/Quinn/Animation/Idle_Rifle_Ironsights",
+        "base_frame": 0,
+        "source_frame_30fps": 60,
+        "requirement": "One sampled frame, static pose at yaw 90 and pitch 0 degrees. Preserve shoulder and grip alignment against base."
+      }
+    },
+    {
+      "id": "core.anim.aim_rd",
+      "name": "Aim_Ironsights_RD",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Ironsights_RD",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Space_Ironsights sliced in CORE04",
+      "optional": false,
+      "used_by": [
+        "CORE04"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "Mesh Space",
+        "base_pose": "/Game/Workshop/Characters/Quinn/Animation/Idle_Rifle_Ironsights",
+        "base_frame": 0,
+        "source_frame_30fps": 80,
+        "requirement": "One sampled frame, static pose at yaw 90 and pitch -90 degrees. Preserve shoulder and grip alignment against base."
+      }
+    },
+    {
+      "id": "core.anim.aim_reel",
+      "name": "Aim_Space_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Space_Ironsights",
+      "source": "/Game/AnimStarterPack/Aim_Space_Ironsights retargeted in CORE03",
+      "optional": false,
+      "used_by": [
+        "CORE03",
+        "CORE04"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "No additive",
+        "requirement": "30 fps reel containing center/up/down poses in center, left and right families at frames 0,10,20,30,40,50,60,70,80."
+      }
+    },
+    {
+      "id": "core.anim.aim_ru",
+      "name": "Aim_Ironsights_RU",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Ironsights_RU",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Space_Ironsights sliced in CORE04",
+      "optional": false,
+      "used_by": [
+        "CORE04"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "Mesh Space",
+        "base_pose": "/Game/Workshop/Characters/Quinn/Animation/Idle_Rifle_Ironsights",
+        "base_frame": 0,
+        "source_frame_30fps": 70,
+        "requirement": "One sampled frame, static pose at yaw 90 and pitch 90 degrees. Preserve shoulder and grip alignment against base."
+      }
+    },
+    {
+      "id": "core.anim.jump_land",
+      "name": "MM_Rifle_Jump_Fall_Land",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Characters/Mannequins/Anims/Rifle/Jump/MM_Rifle_Jump_Fall_Land",
+      "source": "UE 5.6 Third Person Blueprint template, None variant",
+      "optional": false,
+      "used_by": [
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "No additive",
+        "loop": false,
+        "requirement": "One-shot landing with more than 0.2 seconds for the remaining-time rule."
+      }
+    },
+    {
+      "id": "core.anim.jump_loop",
+      "name": "MM_Rifle_Jump_Fall_Loop",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Characters/Mannequins/Anims/Rifle/Jump/MM_Rifle_Jump_Fall_Loop",
+      "source": "UE 5.6 Third Person Blueprint template, None variant",
+      "optional": false,
+      "used_by": [
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "No additive",
+        "loop": true,
+        "requirement": "Seamless airborne loop held while isFalling."
+      }
+    },
+    {
+      "id": "core.anim.jump_start",
+      "name": "MM_Rifle_Jump_Start",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Characters/Mannequins/Anims/Rifle/Jump/MM_Rifle_Jump_Start",
+      "source": "UE 5.6 Third Person Blueprint template, None variant",
+      "optional": false,
+      "used_by": [
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "No additive",
+        "loop": false,
+        "requirement": "One-shot takeoff with more than 0.2 seconds for the remaining-time rule."
+      }
+    },
+    {
+      "id": "core.anim.locomotion_blend",
+      "name": "BS_IdleToSprint",
+      "category": "blend_space_2d",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/BS/BS_IdleToSprint",
+      "source": "Authored in CORE03 from Starter Pack exports",
+      "optional": false,
+      "used_by": [
+        "CORE03",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "No additive",
+        "requirement": "Direction [-180,180] and speed [0,800], twelve sample bindings in CORE03, continuous backward seam, rate 1 and looping locomotion."
+      }
+    },
+    {
+      "id": "core.anim.player_abp",
+      "name": "ABP_Player",
+      "category": "anim_blueprint",
+      "ue_path": "/Game/Workshop/Characters/Quinn/ABP_Player",
+      "source": "Authored in CORE03 through CORE07",
+      "optional": false,
+      "used_by": [
+        "CORE03",
+        "CORE04",
+        "CORE05",
+        "CORE06",
+        "CORE07",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "parent": "AnimInstance",
+        "root_motion_mode": "Root Motion from Montages Only",
+        "requirement": "Preserve owner cache and update fields, locomotion and jump graphs, LocomotionCache, AimCache, branch filter and both slots."
+      }
+    },
+    {
+      "id": "core.anim.primary_a",
+      "name": "Primary_Attack_A_Normal",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/Countess/Primary_Attack_A_Normal",
+      "source": "/Game/ParagonCountess/Characters/Heroes/Countess/Animations/Primary_Attack_A_Normal retargeted in CORE06",
+      "optional": false,
+      "used_by": [
+        "CORE06"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "No additive",
+        "loop": false,
+        "reference_length_30fps_frames": 27,
+        "requirement": "light_1 first strike and compatible follow-up pose. Keep the montage-relative combo windows inside their assigned sections."
+      }
+    },
+    {
+      "id": "core.anim.primary_b",
+      "name": "Primary_Attack_B_Normal",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/Countess/Primary_Attack_B_Normal",
+      "source": "/Game/ParagonCountess/Characters/Heroes/Countess/Animations/Primary_Attack_B_Normal retargeted in CORE06",
+      "optional": false,
+      "used_by": [
+        "CORE06"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "No additive",
+        "loop": false,
+        "reference_length_30fps_frames": 27,
+        "requirement": "light_2 second strike with uninterrupted light_3 exit. Keep the montage-relative combo windows inside their assigned sections."
+      }
+    },
+    {
+      "id": "core.anim.rifle_fire",
+      "name": "Fire_Rifle_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/Fire_Rifle_Ironsights",
+      "source": "/Game/AnimStarterPack/Fire_Rifle_Ironsights retargeted in CORE03",
+      "optional": false,
+      "used_by": [
+        "CORE03",
+        "CORE07"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "Local Space",
+        "requirement": "7 frame intervals at 30 fps, repeatable recoil with neutral reference at seam and preserved grip.",
+        "base_pose": "/Game/Workshop/Characters/Quinn/Animation/Idle_Rifle_Ironsights",
+        "base_frame": 0
+      }
+    },
+    {
+      "id": "core.anim.rifle_idle",
+      "name": "Idle_Rifle_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/Idle_Rifle_Ironsights",
+      "source": "/Game/AnimStarterPack/Idle_Rifle_Ironsights retargeted in CORE03",
+      "optional": false,
+      "used_by": [
+        "CORE03",
+        "CORE04",
+        "CORE07"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "No additive",
+        "requirement": "Neutral steady grip. Frame 0 is the reference for all rifle and aim additive assets."
+      }
+    },
+    {
+      "id": "core.anim.rifle_reload",
+      "name": "Reload_Rifle_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/Reload_Rifle_Ironsights",
+      "source": "/Game/AnimStarterPack/Reload_Rifle_Ironsights retargeted in CORE03",
+      "optional": false,
+      "used_by": [
+        "CORE03",
+        "CORE07"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "Local Space",
+        "requirement": "65 frame intervals at 30 fps, one-shot reload returning to idle-ready grip.",
+        "base_pose": "/Game/Workshop/Characters/Quinn/Animation/Idle_Rifle_Ironsights",
+        "base_frame": 0
+      }
+    },
+    {
+      "id": "core.anim.rifle_sprint",
+      "name": "Sprint_Fwd_Rifle",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/Sprint_Fwd_Rifle",
+      "source": "/Game/AnimStarterPack/Sprint_Fwd_Rifle retargeted in CORE03",
+      "optional": false,
+      "used_by": [
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "No additive",
+        "requirement": "Forward rifle sprint looping gait at the 800 cm/s sample."
+      }
+    },
+    {
+      "id": "core.anim.rifle_walk_bwd",
+      "name": "Walk_Bwd_Rifle_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/Walk_Bwd_Rifle_Ironsights",
+      "source": "/Game/AnimStarterPack/Walk_Bwd_Rifle_Ironsights retargeted in CORE03",
+      "optional": false,
+      "used_by": [
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "No additive",
+        "requirement": "Backward rifle-ready looping gait, suitable for both seam samples."
+      }
+    },
+    {
+      "id": "core.anim.rifle_walk_fwd",
+      "name": "Walk_Fwd_Rifle_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/Walk_Fwd_Rifle_Ironsights",
+      "source": "/Game/AnimStarterPack/Walk_Fwd_Rifle_Ironsights retargeted in CORE03",
+      "optional": false,
+      "used_by": [
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "No additive",
+        "requirement": "Forward rifle-ready looping gait, matching cycle/pelvis to the lateral and backward gaits."
+      }
+    },
+    {
+      "id": "core.anim.rifle_walk_lt",
+      "name": "Walk_Lt_Rifle_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/Walk_Lt_Rifle_Ironsights",
+      "source": "/Game/AnimStarterPack/Walk_Lt_Rifle_Ironsights retargeted in CORE03",
+      "optional": false,
+      "used_by": [
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "No additive",
+        "requirement": "Character-left rifle-ready looping lateral gait."
+      }
+    },
+    {
+      "id": "core.anim.rifle_walk_rt",
+      "name": "Walk_Rt_Rifle_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/Walk_Rt_Rifle_Ironsights",
+      "source": "/Game/AnimStarterPack/Walk_Rt_Rifle_Ironsights retargeted in CORE03",
+      "optional": false,
+      "used_by": [
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": false,
+        "additive": "No additive",
+        "requirement": "Character-right rifle-ready looping lateral gait, including at (+90,200)."
+      }
+    },
+    {
+      "id": "core.anim.roll",
+      "name": "A_Roll_IdleFwd",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/A_Roll_IdleFwd",
+      "source": "/Game/FreeSampleAnimationSet/Animations/DashDodgeRollSet/Mannequin/RootMotion/Roll/A_Roll_IdleFwd retargeted in CORE05",
+      "optional": false,
+      "used_by": [
+        "CORE05"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "root_motion": true,
+        "root_lock": "Ref Pose",
+        "force_root_lock": false,
+        "use_normalized_root_motion_scale": true,
+        "additive": "No additive",
+        "duration_seconds": 1,
+        "fps": 30,
+        "loop": false,
+        "requirement": "Forward root translation, start from grounded idle and recover upright without endpoint snapback."
+      }
+    },
+    {
+      "id": "core.bp.montage_request",
+      "name": "BPC_MontageRequest",
+      "category": "blueprint",
+      "ue_path": "/Game/Workshop/Blueprints/BPC_MontageRequest",
+      "source": "Authored in CORE05",
+      "optional": false,
+      "used_by": [
+        "CORE05",
+        "CORE06",
+        "CORE07",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "requirement": "Derive from ActorComponent. One instance per call. Start takes Mesh, Montage and Section. Terminal passes that component identity once on completion, interruption or failed play."
+      }
+    },
+    {
+      "id": "core.bp.player_character",
+      "name": "BP_PlayerChar",
+      "category": "blueprint",
+      "ue_path": "/Game/Workshop/Blueprints/BP_PlayerChar",
+      "source": "Authored in CORE01 through CORE09",
+      "optional": false,
+      "used_by": [
+        "CORE01",
+        "CORE02",
+        "CORE03",
+        "CORE04",
+        "CORE05",
+        "CORE06",
+        "CORE07",
+        "CORE08",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "requirement": "Derive from Character. Preserve Mesh, Capsule, Character Movement, SpringArm, Camera, event/member contracts and prop child names."
+      }
+    },
+    {
+      "id": "core.bp.player_controller",
+      "name": "BP_PlayerController",
+      "category": "blueprint",
+      "ue_path": "/Game/Workshop/Blueprints/BP_PlayerController",
+      "source": "Authored in CORE01 and CORE02",
+      "optional": false,
+      "used_by": [
+        "CORE01",
+        "CORE02",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "requirement": "Derive from PlayerController. Register IMC_Player at priority 0 on the owning local subsystem."
+      }
+    },
+    {
+      "id": "core.input.aim",
+      "name": "IA_Aim",
+      "category": "input_action",
+      "ue_path": "/Game/Workshop/Inputs/Actions/IA_Aim",
+      "source": "Authored in CORE02",
+      "optional": false,
+      "used_by": [
+        "CORE02",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "value_type": "Digital",
+        "triggers": [],
+        "modifiers": [],
+        "requirement": "Use Started and both release events. Preserve gamepad left trigger and same-context right mouse binding."
+      }
+    },
+    {
+      "id": "core.input.dodge",
+      "name": "IA_Dodge",
+      "category": "input_action",
+      "ue_path": "/Game/Workshop/Inputs/Actions/IA_Dodge",
+      "source": "Authored in CORE02",
+      "optional": false,
+      "used_by": [
+        "CORE02",
+        "CORE05",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "value_type": "Digital",
+        "triggers": [],
+        "modifiers": [],
+        "requirement": "Use Started. Hold/release does not stop playback."
+      }
+    },
+    {
+      "id": "core.input.heavy_attack",
+      "name": "IA_HeavyAttack",
+      "category": "input_action",
+      "ue_path": "/Game/Workshop/Inputs/Actions/IA_HeavyAttack",
+      "source": "Authored in CORE02",
+      "optional": false,
+      "used_by": [
+        "CORE02",
+        "CORE06",
+        "CORE07",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "value_type": "Digital",
+        "triggers": [],
+        "modifiers": [],
+        "requirement": "Use Started and both releases. Choose melee or looped fire from current aim after shared-button dispatch."
+      }
+    },
+    {
+      "id": "core.input.jump",
+      "name": "IA_Jump",
+      "category": "input_action",
+      "ue_path": "/Game/Workshop/Inputs/Actions/IA_Jump",
+      "source": "Authored in CORE02",
+      "optional": false,
+      "used_by": [
+        "CORE02",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "value_type": "Digital",
+        "triggers": [],
+        "modifiers": [],
+        "requirement": "Use Started and both release events. While dodging reject Started only."
+      }
+    },
+    {
+      "id": "core.input.light_attack",
+      "name": "IA_LightAttack",
+      "category": "input_action",
+      "ue_path": "/Game/Workshop/Inputs/Actions/IA_LightAttack",
+      "source": "Authored in CORE02",
+      "optional": false,
+      "used_by": [
+        "CORE02",
+        "CORE06",
+        "CORE07",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "value_type": "Digital",
+        "triggers": [],
+        "modifiers": [],
+        "requirement": "Use Started. Choose melee or one-shot reload from the current aim mode."
+      }
+    },
+    {
+      "id": "core.input.look",
+      "name": "IA_Look",
+      "category": "input_action",
+      "ue_path": "/Game/Workshop/Inputs/Actions/IA_Look",
+      "source": "Authored in CORE02",
+      "optional": false,
+      "used_by": [
+        "CORE02",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "value_type": "Axis2D",
+        "triggers": [],
+        "modifiers": [],
+        "requirement": "X yaw, Y pitch. Negate mouse Y only. Preserve the device dead-zone settings."
+      }
+    },
+    {
+      "id": "core.input.move",
+      "name": "IA_Move",
+      "category": "input_action",
+      "ue_path": "/Game/Workshop/Inputs/Actions/IA_Move",
+      "source": "Authored in CORE02",
+      "optional": false,
+      "used_by": [
+        "CORE02",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "value_type": "Axis2D",
+        "triggers": [],
+        "modifiers": [],
+        "requirement": "X strafe, Y forward, camera-relative. W positive Y, S negative Y, D positive X, A negative X."
+      }
+    },
+    {
+      "id": "core.input.player_context",
+      "name": "IMC_Player",
+      "category": "input_mapping_context",
+      "ue_path": "/Game/Workshop/Inputs/IMC_Player",
+      "source": "Authored in CORE02",
+      "optional": false,
+      "used_by": [
+        "CORE02",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "requirement": "Preserve 19 mappings, both RightMouseButton actions in one context, input-side modifiers and priority 0. Bind controller to the replacement context."
+      }
+    },
+    {
+      "id": "core.input.sprint",
+      "name": "IA_Sprint",
+      "category": "input_action",
+      "ue_path": "/Game/Workshop/Inputs/Actions/IA_Sprint",
+      "source": "Authored in CORE02",
+      "optional": false,
+      "used_by": [
+        "CORE02",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "value_type": "Digital",
+        "triggers": [],
+        "modifiers": [],
+        "requirement": "Use Started and both release events for movement caps 800 and 600."
+      }
+    },
+    {
+      "id": "core.montage.fire",
+      "name": "AM_Fire_Rifle_Ironsights",
+      "category": "anim_montage",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/Montage/AM_Fire_Rifle_Ironsights",
+      "source": "Authored in CORE07",
+      "optional": false,
+      "used_by": [
+        "CORE07",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "slot": "DefaultGroup.UpperBody",
+        "sections": [
+          "Default"
+        ],
+        "requirement": "Local Space additive from rifle idle frame 0, root motion off, Default self-loop until release or interruption."
+      }
+    },
+    {
+      "id": "core.montage.heavy",
+      "name": "AM_Secondary_Attack_A",
+      "category": "anim_montage",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/Montage/AM_Secondary_Attack_A",
+      "source": "Authored in CORE06",
+      "optional": false,
+      "used_by": [
+        "CORE06",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "slot": "DefaultGroup.FullBody",
+        "sections": [
+          "heavy_1",
+          "heavy_2"
+        ],
+        "requirement": "Two root-motion one-shot sections, no automatic links. Window on heavy_1 with both crossovers as specified in CORE06."
+      }
+    },
+    {
+      "id": "core.montage.light",
+      "name": "AM_Primary_Attack_A_Normal",
+      "category": "anim_montage",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/Montage/AM_Primary_Attack_A_Normal",
+      "source": "Authored in CORE06",
+      "optional": false,
+      "used_by": [
+        "CORE06",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "slot": "DefaultGroup.FullBody",
+        "sections": [
+          "light_1",
+          "light_2",
+          "light_3"
+        ],
+        "requirement": "Three non-additive one-shot sections. Explicit starts, no automatic links. Combo windows on first two sections with CORE06 payloads."
+      }
+    },
+    {
+      "id": "core.montage.reload",
+      "name": "AM_Reload_Rifle_Ironsights",
+      "category": "anim_montage",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/Montage/AM_Reload_Rifle_Ironsights",
+      "source": "Authored in CORE07",
+      "optional": false,
+      "used_by": [
+        "CORE07",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "slot": "DefaultGroup.UpperBody",
+        "sections": [
+          "Default"
+        ],
+        "requirement": "Local Space additive from rifle idle frame 0, root motion off, one-shot with terminal cleanup."
+      }
+    },
+    {
+      "id": "core.montage.roll",
+      "name": "AM_Roll_IdleFwd",
+      "category": "anim_montage",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Animation/Montage/AM_Roll_IdleFwd",
+      "source": "Authored in CORE05",
+      "optional": false,
+      "used_by": [
+        "CORE05",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "skeleton": "${SKELETON}",
+        "slot": "DefaultGroup.FullBody",
+        "sections": [
+          "Default"
+        ],
+        "requirement": "One 1 s forward roll at rate 1, No additive with Root Motion. Rotation state on frames 0?10 at 30 fps, Default has no successor."
+      }
+    },
+    {
+      "id": "core.notify.combo_window",
+      "name": "ANS_ComboWindow",
+      "category": "anim_notify_state_blueprint",
+      "ue_path": "/Game/Workshop/Blueprints/Notifies/ANS_ComboWindow",
+      "source": "Authored in CORE06",
+      "optional": false,
+      "used_by": [
+        "CORE06",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "requirement": "AnimNotifyState with both editable montage/section pairs. Publish only for owning melee, handle natural end, preserve shared-class statelessness and montage branch point delivery."
+      }
+    },
+    {
+      "id": "core.notify.root_rotation",
+      "name": "ANS_DisableRootRotation",
+      "category": "anim_notify_state_blueprint",
+      "ue_path": "/Game/Workshop/Blueprints/Notifies/ANS_DisableRootRotation",
+      "source": "Authored in CORE05",
+      "optional": false,
+      "used_by": [
+        "CORE05",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "requirement": "AnimNotifyState, Begin=true and End=false for physics rotation during root motion. Preserve the frame 0?10 window and clear on interrupted owner request."
+      }
+    },
+    {
+      "id": "core.plugin.control_rig",
+      "name": "ControlRig",
+      "category": "plugin",
+      "ue_path": "/Script/ControlRig",
+      "source": "UE 5.6 editor plugin ControlRig",
+      "optional": false,
+      "used_by": [
+        "CORE01"
+      ],
+      "replacement_contract": {
+        "requirement": "Preserve template mannequin rig and post-process dependencies.",
+        "plugin_name": "ControlRig"
+      }
+    },
+    {
+      "id": "core.plugin.enhanced_input",
+      "name": "EnhancedInput",
+      "category": "plugin",
+      "ue_path": "/Script/EnhancedInput",
+      "source": "UE 5.6 editor plugin EnhancedInput",
+      "optional": false,
+      "used_by": [
+        "CORE01",
+        "CORE02"
+      ],
+      "replacement_contract": {
+        "requirement": "Provide UInputAction, UInputMappingContext, EnhancedPlayerInput, EnhancedInputComponent and local subsystem API with Started, Triggered, Canceled and Completed.",
+        "plugin_name": "EnhancedInput"
+      }
+    },
+    {
+      "id": "core.plugin.fab",
+      "name": "Fab",
+      "category": "plugin",
+      "ue_path": "/Script/Fab",
+      "source": "UE 5.6 editor plugin Fab",
+      "optional": false,
+      "used_by": [
+        "CORE01",
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "requirement": "Provide licensed source packs for editor import. An already-installed equivalent pack fulfills acquisition.",
+        "plugin_name": "Fab"
+      }
+    },
+    {
+      "id": "core.plugin.gameplay_state_tree",
+      "name": "GameplayStateTree",
+      "category": "plugin",
+      "ue_path": "/Script/GameplayStateTreeModule",
+      "source": "UE 5.6 editor plugin GameplayStateTree",
+      "optional": false,
+      "used_by": [
+        "CORE01"
+      ],
+      "replacement_contract": {
+        "requirement": "Keep the stock template project plugin enabled.",
+        "plugin_name": "GameplayStateTree"
+      }
+    },
+    {
+      "id": "core.plugin.ik_rig",
+      "name": "IKRig",
+      "category": "plugin",
+      "ue_path": "/Script/IKRig",
+      "source": "UE 5.6 editor plugin IKRig",
+      "optional": false,
+      "used_by": [
+        "CORE01",
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "requirement": "Provide UE 5.6 Retarget Animations with Auto Generate Retargeter or produce exactly equivalent target-skeleton AnimSequences.",
+        "plugin_name": "IKRig"
+      }
+    },
+    {
+      "id": "core.plugin.interchange",
+      "name": "Interchange",
+      "category": "plugin",
+      "ue_path": "/Script/InterchangePipelines",
+      "source": "UE 5.6 editor plugin Interchange",
+      "optional": false,
+      "used_by": [
+        "CORE01"
+      ],
+      "replacement_contract": {
+        "requirement": "Provide the Interchange FBX pipeline or equivalent static-mesh import preserving UE units, material slots and original pivot.",
+        "plugin_name": "Interchange"
+      }
+    },
+    {
+      "id": "core.plugin.modeling_tools",
+      "name": "ModelingToolsEditorMode",
+      "category": "plugin",
+      "ue_path": "/Script/ModelingToolsEditorMode",
+      "source": "UE 5.6 editor plugin ModelingToolsEditorMode",
+      "optional": false,
+      "used_by": [
+        "CORE01"
+      ],
+      "replacement_contract": {
+        "requirement": "Keep the template editor-only modeling tools enabled.",
+        "plugin_name": "ModelingToolsEditorMode"
+      }
+    },
+    {
+      "id": "core.source.countess_e",
+      "name": "Ability_E",
+      "category": "anim_sequence",
+      "ue_path": "/Game/ParagonCountess/Characters/Heroes/Countess/Animations/Ability_E",
+      "source": "Epic Games Paragon: Countess via Fab",
+      "optional": false,
+      "used_by": [
+        "CORE06"
+      ],
+      "replacement_contract": {
+        "skeleton": "Source skeleton of the Countess preview mesh",
+        "requirement": "heavy_2 moving finisher ending in recovery. Preserve timing, hand trajectories and authored root track."
+      }
+    },
+    {
+      "id": "core.source.countess_mesh",
+      "name": "SM_Countess",
+      "category": "skeletal_mesh",
+      "ue_path": "/Game/ParagonCountess/Characters/Heroes/Countess/Meshes/SM_Countess",
+      "source": "Epic Games Paragon: Countess via Fab",
+      "optional": false,
+      "used_by": [
+        "CORE06"
+      ],
+      "replacement_contract": {
+        "requirement": "Use the AnimSequences source preview mesh from this pack. Match source skeleton and root/grip chains for the retargeter."
+      }
+    },
+    {
+      "id": "core.source.countess_pack",
+      "name": "Paragon: Countess",
+      "category": "content_pack",
+      "ue_path": "/Game/ParagonCountess",
+      "source": "Epic Games Paragon: Countess via Fab",
+      "optional": false,
+      "used_by": [
+        "CORE06"
+      ],
+      "replacement_contract": {
+        "requirement": "Provide the five compatible melee source clips and their source preview mesh."
+      }
+    },
+    {
+      "id": "core.source.countess_primary_a",
+      "name": "Primary_Attack_A_Normal",
+      "category": "anim_sequence",
+      "ue_path": "/Game/ParagonCountess/Characters/Heroes/Countess/Animations/Primary_Attack_A_Normal",
+      "source": "Epic Games Paragon: Countess via Fab",
+      "optional": false,
+      "used_by": [
+        "CORE06"
+      ],
+      "replacement_contract": {
+        "skeleton": "Source skeleton of the Countess preview mesh",
+        "requirement": "light_1 first strike and compatible follow-up pose. Preserve timing, hand trajectories and authored root track."
+      }
+    },
+    {
+      "id": "core.source.countess_primary_b",
+      "name": "Primary_Attack_B_Normal",
+      "category": "anim_sequence",
+      "ue_path": "/Game/ParagonCountess/Characters/Heroes/Countess/Animations/Primary_Attack_B_Normal",
+      "source": "Epic Games Paragon: Countess via Fab",
+      "optional": false,
+      "used_by": [
+        "CORE06"
+      ],
+      "replacement_contract": {
+        "skeleton": "Source skeleton of the Countess preview mesh",
+        "requirement": "light_2 second strike with uninterrupted light_3 exit. Preserve timing, hand trajectories and authored root track."
+      }
+    },
+    {
+      "id": "core.source.countess_q",
+      "name": "Ability_Q",
+      "category": "anim_sequence",
+      "ue_path": "/Game/ParagonCountess/Characters/Heroes/Countess/Animations/Ability_Q",
+      "source": "Epic Games Paragon: Countess via Fab",
+      "optional": false,
+      "used_by": [
+        "CORE06"
+      ],
+      "replacement_contract": {
+        "skeleton": "Source skeleton of the Countess preview mesh",
+        "requirement": "heavy_1 moving strike, with directional forward root track. Preserve timing, hand trajectories and authored root track."
+      }
+    },
+    {
+      "id": "core.source.countess_rmb",
+      "name": "Ability_RMB",
+      "category": "anim_sequence",
+      "ue_path": "/Game/ParagonCountess/Characters/Heroes/Countess/Animations/Ability_RMB",
+      "source": "Epic Games Paragon: Countess via Fab",
+      "optional": false,
+      "used_by": [
+        "CORE06"
+      ],
+      "replacement_contract": {
+        "skeleton": "Source skeleton of the Countess preview mesh",
+        "requirement": "light_3 finisher and recovery. Preserve timing, hand trajectories and authored root track."
+      }
+    },
+    {
+      "id": "core.source.roll_mesh",
+      "name": "SKM_Manny_Simple",
+      "category": "skeletal_mesh",
+      "ue_path": "/Game/FreeSampleAnimationSet/Demo/Mannequins/Meshes/SKM_Manny_Simple",
+      "source": "VanillaLoop Free Sample Animation Set via Fab, DashDodgeRollSet edition",
+      "optional": false,
+      "used_by": [
+        "CORE05"
+      ],
+      "replacement_contract": {
+        "skeleton": "/Game/FreeSampleAnimationSet/Demo/Mannequins/Meshes/SK_Mannequin",
+        "requirement": "Match source roll skeleton with an animated root; retarget displacement and orientation to the target."
+      }
+    },
+    {
+      "id": "core.source.roll_original",
+      "name": "A_Roll_IdleFwd",
+      "category": "anim_sequence",
+      "ue_path": "/Game/FreeSampleAnimationSet/Animations/DashDodgeRollSet/Mannequin/RootMotion/Roll/A_Roll_IdleFwd",
+      "source": "VanillaLoop Free Sample Animation Set via Fab, DashDodgeRollSet edition",
+      "optional": false,
+      "used_by": [
+        "CORE05"
+      ],
+      "replacement_contract": {
+        "skeleton": "/Game/FreeSampleAnimationSet/Demo/Mannequins/Meshes/SK_Mannequin",
+        "root_motion_track": "forward translation",
+        "requirement": "One non-additive second at 30 fps with meaningful root displacement and steerable opening ten frames."
+      }
+    },
+    {
+      "id": "core.source.roll_pack",
+      "name": "Free Sample Animation Set",
+      "category": "content_pack",
+      "ue_path": "/Game/FreeSampleAnimationSet",
+      "source": "VanillaLoop Free Sample Animation Set via Fab, DashDodgeRollSet edition",
+      "optional": false,
+      "used_by": [
+        "CORE05"
+      ],
+      "replacement_contract": {
+        "requirement": "Provide the one-second root-motion forward idle roll plus compatible Manny source mesh/skeleton."
+      }
+    },
+    {
+      "id": "core.source.roll_skeleton",
+      "name": "SK_Mannequin",
+      "category": "skeleton",
+      "ue_path": "/Game/FreeSampleAnimationSet/Demo/Mannequins/Meshes/SK_Mannequin",
+      "source": "VanillaLoop Free Sample Animation Set via Fab, DashDodgeRollSet edition",
+      "optional": false,
+      "used_by": [
+        "CORE05"
+      ],
+      "replacement_contract": {
+        "requirement": "Source roll root must be present and animated. Provide compatible source skeletal mesh."
+      }
+    },
+    {
+      "id": "core.source.starter_aim",
+      "name": "Aim_Space_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/AnimStarterPack/Aim_Space_Ironsights",
+      "source": "Epic Games Animation Starter Pack via Fab (5.2 compatibility release in UE 5.6)",
+      "optional": false,
+      "used_by": [
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "skeleton": "/Game/AnimStarterPack/UE4_Mannequin/Mesh/UE4_Mannequin_Skeleton",
+        "requirement": "30 fps reel containing center/up/down poses in center, left and right families at frames 0,10,20,30,40,50,60,70,80."
+      }
+    },
+    {
+      "id": "core.source.starter_fire",
+      "name": "Fire_Rifle_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/AnimStarterPack/Fire_Rifle_Ironsights",
+      "source": "Epic Games Animation Starter Pack via Fab (5.2 compatibility release in UE 5.6)",
+      "optional": false,
+      "used_by": [
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "skeleton": "/Game/AnimStarterPack/UE4_Mannequin/Mesh/UE4_Mannequin_Skeleton",
+        "requirement": "7 frame intervals at 30 fps, repeatable recoil with neutral reference at seam and preserved grip."
+      }
+    },
+    {
+      "id": "core.source.starter_idle",
+      "name": "Idle_Rifle_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/AnimStarterPack/Idle_Rifle_Ironsights",
+      "source": "Epic Games Animation Starter Pack via Fab (5.2 compatibility release in UE 5.6)",
+      "optional": false,
+      "used_by": [
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "skeleton": "/Game/AnimStarterPack/UE4_Mannequin/Mesh/UE4_Mannequin_Skeleton",
+        "requirement": "Neutral steady grip. Frame 0 is the reference for all rifle and aim additive assets."
+      }
+    },
+    {
+      "id": "core.source.starter_mesh",
+      "name": "SK_Mannequin",
+      "category": "skeletal_mesh",
+      "ue_path": "/Game/AnimStarterPack/UE4_Mannequin/Mesh/SK_Mannequin",
+      "source": "Epic Games Animation Starter Pack via Fab (5.2 compatibility release in UE 5.6)",
+      "optional": false,
+      "used_by": [
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "skeleton": "/Game/AnimStarterPack/UE4_Mannequin/Mesh/UE4_Mannequin_Skeleton",
+        "requirement": "Preview mesh must use the source animation skeleton and be compatible with auto IK retargeting."
+      }
+    },
+    {
+      "id": "core.source.starter_pack",
+      "name": "Animation Starter Pack",
+      "category": "content_pack",
+      "ue_path": "/Game/AnimStarterPack",
+      "source": "Epic Games Animation Starter Pack via Fab (5.2 compatibility release in UE 5.6)",
+      "optional": false,
+      "used_by": [
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "requirement": "Provide the nine source clips, UE4 source rig, correct rifle stance, aim reel timing, recoil/reload lengths and consistent pelvis/root orientation."
+      }
+    },
+    {
+      "id": "core.source.starter_reload",
+      "name": "Reload_Rifle_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/AnimStarterPack/Reload_Rifle_Ironsights",
+      "source": "Epic Games Animation Starter Pack via Fab (5.2 compatibility release in UE 5.6)",
+      "optional": false,
+      "used_by": [
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "skeleton": "/Game/AnimStarterPack/UE4_Mannequin/Mesh/UE4_Mannequin_Skeleton",
+        "requirement": "65 frame intervals at 30 fps, one-shot reload returning to idle-ready grip."
+      }
+    },
+    {
+      "id": "core.source.starter_skeleton",
+      "name": "UE4_Mannequin_Skeleton",
+      "category": "skeleton",
+      "ue_path": "/Game/AnimStarterPack/UE4_Mannequin/Mesh/UE4_Mannequin_Skeleton",
+      "source": "Epic Games Animation Starter Pack via Fab (5.2 compatibility release in UE 5.6)",
+      "optional": false,
+      "used_by": [
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "requirement": "All Starter Pack source clips must use this or a complete replacement source rig with mapped root, spine, arms, hands and legs."
+      }
+    },
+    {
+      "id": "core.source.starter_sprint",
+      "name": "Sprint_Fwd_Rifle",
+      "category": "anim_sequence",
+      "ue_path": "/Game/AnimStarterPack/Sprint_Fwd_Rifle",
+      "source": "Epic Games Animation Starter Pack via Fab (5.2 compatibility release in UE 5.6)",
+      "optional": false,
+      "used_by": [
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "skeleton": "/Game/AnimStarterPack/UE4_Mannequin/Mesh/UE4_Mannequin_Skeleton",
+        "requirement": "Forward rifle sprint looping gait at the 800 cm/s sample."
+      }
+    },
+    {
+      "id": "core.source.starter_walk_bwd",
+      "name": "Walk_Bwd_Rifle_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/AnimStarterPack/Walk_Bwd_Rifle_Ironsights",
+      "source": "Epic Games Animation Starter Pack via Fab (5.2 compatibility release in UE 5.6)",
+      "optional": false,
+      "used_by": [
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "skeleton": "/Game/AnimStarterPack/UE4_Mannequin/Mesh/UE4_Mannequin_Skeleton",
+        "requirement": "Backward rifle-ready looping gait, suitable for both seam samples."
+      }
+    },
+    {
+      "id": "core.source.starter_walk_fwd",
+      "name": "Walk_Fwd_Rifle_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/AnimStarterPack/Walk_Fwd_Rifle_Ironsights",
+      "source": "Epic Games Animation Starter Pack via Fab (5.2 compatibility release in UE 5.6)",
+      "optional": false,
+      "used_by": [
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "skeleton": "/Game/AnimStarterPack/UE4_Mannequin/Mesh/UE4_Mannequin_Skeleton",
+        "requirement": "Forward rifle-ready looping gait, matching cycle/pelvis to the lateral and backward gaits."
+      }
+    },
+    {
+      "id": "core.source.starter_walk_lt",
+      "name": "Walk_Lt_Rifle_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/AnimStarterPack/Walk_Lt_Rifle_Ironsights",
+      "source": "Epic Games Animation Starter Pack via Fab (5.2 compatibility release in UE 5.6)",
+      "optional": false,
+      "used_by": [
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "skeleton": "/Game/AnimStarterPack/UE4_Mannequin/Mesh/UE4_Mannequin_Skeleton",
+        "requirement": "Character-left rifle-ready looping lateral gait."
+      }
+    },
+    {
+      "id": "core.source.starter_walk_rt",
+      "name": "Walk_Rt_Rifle_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/AnimStarterPack/Walk_Rt_Rifle_Ironsights",
+      "source": "Epic Games Animation Starter Pack via Fab (5.2 compatibility release in UE 5.6)",
+      "optional": false,
+      "used_by": [
+        "CORE03"
+      ],
+      "replacement_contract": {
+        "skeleton": "/Game/AnimStarterPack/UE4_Mannequin/Mesh/UE4_Mannequin_Skeleton",
+        "requirement": "Character-right rifle-ready looping lateral gait, including at (+90,200)."
+      }
+    },
+    {
+      "id": "core.template.game_mode",
+      "name": "BP_ThirdPersonGameMode",
+      "category": "blueprint",
+      "ue_path": "/Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode",
+      "source": "UE 5.6 Third Person Blueprint template, None variant",
+      "optional": false,
+      "used_by": [
+        "CORE01",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "parent": "GameModeBase",
+        "requirement": "DefaultPawnClass=BP_PlayerChar_C and PlayerControllerClass=BP_PlayerController_C."
+      }
+    },
+    {
+      "id": "core.template.level",
+      "name": "Lvl_ThirdPerson",
+      "category": "world",
+      "ue_path": "/Game/ThirdPerson/Lvl_ThirdPerson",
+      "source": "UE 5.6 Third Person Blueprint template, None variant",
+      "optional": false,
+      "used_by": [
+        "CORE01",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "requirement": "One valid PlayerStart, floor and collision, local PIE possession via BP_ThirdPersonGameMode, default/startup map and level override correctly assigned."
+      }
+    },
+    {
+      "id": "core.template.quinn_material_01",
+      "name": "MI_Quinn_01",
+      "category": "material_instance",
+      "ue_path": "/Game/Characters/Mannequins/Materials/Quinn/MI_Quinn_01",
+      "source": "UE 5.6 Third Person Blueprint template, None variant",
+      "optional": false,
+      "used_by": [
+        "CORE01"
+      ],
+      "replacement_contract": {
+        "requirement": "UV fit and correct template appearance for Quinn_01 slot. Keep asset reference valid or reassign the corresponding mesh element."
+      }
+    },
+    {
+      "id": "core.template.quinn_material_02",
+      "name": "MI_Quinn_02",
+      "category": "material_instance",
+      "ue_path": "/Game/Characters/Mannequins/Materials/Quinn/MI_Quinn_02",
+      "source": "UE 5.6 Third Person Blueprint template, None variant",
+      "optional": false,
+      "used_by": [
+        "CORE01"
+      ],
+      "replacement_contract": {
+        "requirement": "UV fit and correct template appearance for Quinn_02 slot. Keep asset reference valid or reassign the corresponding mesh element."
+      }
+    },
+    {
+      "id": "core.template.quinn_mesh",
+      "name": "SKM_Quinn_Simple",
+      "category": "skeletal_mesh",
+      "ue_path": "/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple",
+      "source": "UE 5.6 Third Person Blueprint template, None variant",
+      "optional": false,
+      "used_by": [
+        "CORE01",
+        "CORE03",
+        "CORE05",
+        "CORE06",
+        "CORE08",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin",
+        "requirement": "Preserve root, spine and both hand chains, centimeter height and TPP forward axis. If swapped as a profile, update mesh/socket offsets and bind an AnimBP for the new skeleton."
+      }
+    },
+    {
+      "id": "core.template.quinn_skeleton",
+      "name": "SK_Mannequin",
+      "category": "skeleton",
+      "ue_path": "/Game/Characters/Mannequins/Meshes/SK_Mannequin",
+      "source": "UE 5.6 Third Person Blueprint template, None variant",
+      "optional": false,
+      "used_by": [
+        "CORE01",
+        "CORE03",
+        "CORE04",
+        "CORE05",
+        "CORE06",
+        "CORE07",
+        "CORE08",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "requirement": "Same skeleton binding on active AnimBP and all runtime clips, blends and montages. Provide root, spine_01, hand_r and hand_l or profile equivalents. Register DefaultGroup.FullBody and DefaultGroup.UpperBody. Runtime root translation must move the capsule."
+      }
+    },
+    {
+      "id": "core.texture.rifle_basecolor",
+      "name": "AK-74HP_Material_001_BaseColor",
+      "category": "texture_2d",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Weapons/Materials/Textures/AK-74HP_Material_001_BaseColor",
+      "source": "Course source art: weapons/ak47/textures/AK-74HP_Material.001_BaseColor.1001.png",
+      "optional": false,
+      "used_by": [
+        "CORE08"
+      ],
+      "replacement_contract": {
+        "uv_channel": 0,
+        "sampler": "Color",
+        "requirement": "Rifle albedo UV0, sRGB color texture."
+      }
+    },
+    {
+      "id": "core.texture.rifle_metallic",
+      "name": "AK-74HP_Material_001_Metallic",
+      "category": "texture_2d",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Weapons/Materials/Textures/AK-74HP_Material_001_Metallic",
+      "source": "Course source art: weapons/ak47/textures/AK-74HP_Material.001_Metallic.1001.png",
+      "optional": false,
+      "used_by": [
+        "CORE08"
+      ],
+      "replacement_contract": {
+        "uv_channel": 0,
+        "sampler": "Color",
+        "requirement": "Grayscale Metallic scalar, UV0, source uses color-compatible texture/sampler pairing."
+      }
+    },
+    {
+      "id": "core.texture.rifle_normal",
+      "name": "AK-74HP_Material_001_Normal",
+      "category": "texture_2d",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Weapons/Materials/Textures/AK-74HP_Material_001_Normal",
+      "source": "Course source art: weapons/ak47/textures/AK-74HP_Material.001_Normal.1001.png",
+      "optional": false,
+      "used_by": [
+        "CORE08"
+      ],
+      "replacement_contract": {
+        "uv_channel": 0,
+        "sampler": "Normal",
+        "requirement": "Tangent-space normal map for UV0, Normalmap compression and sRGB disabled."
+      }
+    },
+    {
+      "id": "core.texture.rifle_roughness",
+      "name": "AK-74HP_Material_001_Roughness",
+      "category": "texture_2d",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Weapons/Materials/Textures/AK-74HP_Material_001_Roughness",
+      "source": "Course source art: weapons/ak47/textures/AK-74HP_Material.001_Roughness.1001.png",
+      "optional": false,
+      "used_by": [
+        "CORE08"
+      ],
+      "replacement_contract": {
+        "uv_channel": 0,
+        "sampler": "Color",
+        "requirement": "Grayscale Roughness scalar, UV0, source uses color-compatible texture/sampler pairing."
+      }
+    },
+    {
+      "id": "core.weapon.ak74",
+      "name": "AK-74",
+      "category": "static_mesh",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Weapons/AK-74",
+      "source": "Course source art: weapons/ak47/AK-74.fbx",
+      "optional": false,
+      "used_by": [
+        "CORE08",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "socket": "R_hand_socket",
+        "material_slot_0": "AK74",
+        "mobility": "Movable",
+        "collision": "NoCollision",
+        "requirement": "Rifle trigger grip follows the right hand; left hand contacts the foregrip in rifle idle. Same pivot and UV0 PBR layout or refit both in editor. Keep centimeter scale and a known pivot. Refit component transform for changed pivot."
+      }
+    },
+    {
+      "id": "core.weapon.blade_fallback",
+      "name": "M_BladeFallback",
+      "category": "material",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Weapons/Materials/M_BladeFallback",
+      "source": "Authored in CORE08 for Quinn",
+      "optional": false,
+      "used_by": [
+        "CORE08"
+      ],
+      "replacement_contract": {
+        "requirement": "Opaque Default Lit material usable on both static meshes without a character texture atlas. Maintain shaded metallic blade appearance."
+      }
+    },
+    {
+      "id": "core.weapon.knife",
+      "name": "nyra_knife",
+      "category": "static_mesh",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Weapons/nyra_knife",
+      "source": "Course source art: weapons/nyra/nyra_knife.fbx",
+      "optional": false,
+      "used_by": [
+        "CORE08",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "socket": "L_hand_socket",
+        "material_slot_0": "mat_body",
+        "mobility": "Movable",
+        "collision": "NoCollision",
+        "requirement": "Blade grip aligns with the left palm and attack arc. Keep centimeter scale and a known pivot. Refit component transform for changed pivot."
+      }
+    },
+    {
+      "id": "core.weapon.rifle_material",
+      "name": "M_AK47",
+      "category": "material",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Weapons/Materials/M_AK47",
+      "source": "Authored in CORE08",
+      "optional": false,
+      "used_by": [
+        "CORE08"
+      ],
+      "replacement_contract": {
+        "requirement": "Opaque Default Lit surface, UV0, correct Base Color, Metallic, Normal and Roughness texture connections, compatible sampler types and scalar masks."
+      }
+    },
+    {
+      "id": "core.weapon.sword",
+      "name": "nyra_sword",
+      "category": "static_mesh",
+      "ue_path": "/Game/Workshop/Characters/Quinn/Weapons/nyra_sword",
+      "source": "Course source art: weapons/nyra/nyra_sword.fbx",
+      "optional": false,
+      "used_by": [
+        "CORE08",
+        "CORE09"
+      ],
+      "replacement_contract": {
+        "socket": "R_hand_socket",
+        "material_slot_0": "mat_body",
+        "mobility": "Movable",
+        "collision": "NoCollision",
+        "requirement": "Blade grip aligns with the right palm and attack arc. Keep centimeter scale and a known pivot. Refit component transform for changed pivot."
+      }
+    },
+    {
+      "id": "opt.anim.a_roll_idlefwd",
+      "name": "A_Roll_IdleFwd",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/A_Roll_IdleFwd",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/A_Roll_IdleFwd (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Preserve the forward roll clip and capsule displacement when played in the montage.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.ability_e",
+      "name": "Ability_E",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Countess/Ability_E",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/Countess/Ability_E (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the exact Ability_E segment dependency from the finished Quinn montage. Preserve the source timing and sequence properties.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.ability_q",
+      "name": "Ability_Q",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Countess/Ability_Q",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/Countess/Ability_Q (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the exact Ability_Q segment dependency from the finished Quinn montage. Preserve the source timing and sequence properties.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.ability_rmb",
+      "name": "Ability_RMB",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Countess/Ability_RMB",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/Countess/Ability_RMB (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the exact Ability_RMB segment dependency from the finished Quinn montage. Preserve the source timing and sequence properties.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.abp_nyra",
+      "name": "ABP_Nyra",
+      "category": "anim_blueprint",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/ABP_Nyra",
+      "source": "/Game/Workshop/Characters/Quinn/ABP_Player (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Generated AnimInstance class on the exact selected skeleton. Preserve core owner/update variables, locomotion state machine, cached poses, montage slots and Root Motion from Montages Only. Rebind the upper-body branch to the target skeleton when CORE07 is present.",
+      "used_by": [
+        "OPT01",
+        "OPT03"
+      ]
+    },
+    {
+      "id": "opt.anim.aim_ironsights_c",
+      "name": "Aim_Ironsights_C",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/AO/Aim_Ironsights_C",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Ironsights_C (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the one-frame C sample. Preserve Mesh Space additive settings and rebind reference frame 0 to Nyra Idle_Rifle_Ironsights.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.aim_ironsights_cd",
+      "name": "Aim_Ironsights_CD",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/AO/Aim_Ironsights_CD",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Ironsights_CD (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the one-frame CD sample. Preserve Mesh Space additive settings and rebind reference frame 0 to Nyra Idle_Rifle_Ironsights.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.aim_ironsights_cu",
+      "name": "Aim_Ironsights_CU",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/AO/Aim_Ironsights_CU",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Ironsights_CU (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the one-frame CU sample. Preserve Mesh Space additive settings and rebind reference frame 0 to Nyra Idle_Rifle_Ironsights.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.aim_ironsights_lc",
+      "name": "Aim_Ironsights_LC",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/AO/Aim_Ironsights_LC",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Ironsights_LC (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the one-frame LC sample. Preserve Mesh Space additive settings and rebind reference frame 0 to Nyra Idle_Rifle_Ironsights.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.aim_ironsights_ld",
+      "name": "Aim_Ironsights_LD",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/AO/Aim_Ironsights_LD",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Ironsights_LD (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the one-frame LD sample. Preserve Mesh Space additive settings and rebind reference frame 0 to Nyra Idle_Rifle_Ironsights.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.aim_ironsights_lu",
+      "name": "Aim_Ironsights_LU",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/AO/Aim_Ironsights_LU",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Ironsights_LU (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the one-frame LU sample. Preserve Mesh Space additive settings and rebind reference frame 0 to Nyra Idle_Rifle_Ironsights.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.aim_ironsights_rc",
+      "name": "Aim_Ironsights_RC",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/AO/Aim_Ironsights_RC",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Ironsights_RC (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the one-frame RC sample. Preserve Mesh Space additive settings and rebind reference frame 0 to Nyra Idle_Rifle_Ironsights.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.aim_ironsights_rd",
+      "name": "Aim_Ironsights_RD",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/AO/Aim_Ironsights_RD",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Ironsights_RD (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the one-frame RD sample. Preserve Mesh Space additive settings and rebind reference frame 0 to Nyra Idle_Rifle_Ironsights.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.aim_ironsights_ru",
+      "name": "Aim_Ironsights_RU",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/AO/Aim_Ironsights_RU",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/AO/Aim_Ironsights_RU (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the one-frame RU sample. Preserve Mesh Space additive settings and rebind reference frame 0 to Nyra Idle_Rifle_Ironsights.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.ao_ironsights",
+      "name": "AO_Ironsights",
+      "category": "aim_offset",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/AO/AO_Ironsights",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/AO/AO_Ironsights (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Keep the 2D mesh-space additive aim grid and nine Nyra samples. Preview against the Nyra rifle idle.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.bs_idletosprint",
+      "name": "BS_IdleToSprint",
+      "category": "blend_space",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/BS/BS_IdleToSprint",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/BS/BS_IdleToSprint (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Keep the two Ep08 axes and their twelve samples. Rebind every sample to the matching Nyra animation.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.fire_rifle_ironsights",
+      "name": "Fire_Rifle_Ironsights",
+      "category": "AnimSequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Fire_Rifle_Ironsights",
+      "source": "AnimStarterPack via Ep04; Ep12 retarget only for PROFILE_NYRA",
+      "optional": true,
+      "replacement_contract": "Short recoil cycle, 7 frames at 30 fps on the read-back Quinn asset. Use Local Space additive against same-profile Idle_Rifle_Ironsights frame zero. Disable root motion.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.idle_rifle_ironsights",
+      "name": "Idle_Rifle_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Idle_Rifle_Ironsights",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/Idle_Rifle_Ironsights (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Keep the neutral rifle pose. Use Nyra frame 0 as the base for all nine mesh-space additive pose samples and use this clip as AO preview base.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.mm_rifle_jump_fall_land",
+      "name": "MM_Rifle_Jump_Fall_Land",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Jump/MM_Rifle_Jump_Fall_Land",
+      "source": "/Game/Characters/Mannequins/Anims/Rifle/Jump/MM_Rifle_Jump_Fall_Land (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Preserve the Fall_Land jump clip timing and correspondence to its ABP state.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.mm_rifle_jump_fall_loop",
+      "name": "MM_Rifle_Jump_Fall_Loop",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Jump/MM_Rifle_Jump_Fall_Loop",
+      "source": "/Game/Characters/Mannequins/Anims/Rifle/Jump/MM_Rifle_Jump_Fall_Loop (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Preserve the Fall_Loop jump clip timing and correspondence to its ABP state.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.mm_rifle_jump_start",
+      "name": "MM_Rifle_Jump_Start",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Jump/MM_Rifle_Jump_Start",
+      "source": "/Game/Characters/Mannequins/Anims/Rifle/Jump/MM_Rifle_Jump_Start (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Preserve the Start jump clip timing and correspondence to its ABP state.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.primary_attack_a_normal",
+      "name": "Primary_Attack_A_Normal",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Countess/Primary_Attack_A_Normal",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/Countess/Primary_Attack_A_Normal (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the exact Primary_Attack_A_Normal segment dependency from the finished Quinn montage. Preserve the source timing and sequence properties.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.primary_attack_b_normal",
+      "name": "Primary_Attack_B_Normal",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Countess/Primary_Attack_B_Normal",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/Countess/Primary_Attack_B_Normal (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the exact Primary_Attack_B_Normal segment dependency from the finished Quinn montage. Preserve the source timing and sequence properties.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.reload_rifle_ironsights",
+      "name": "Reload_Rifle_Ironsights",
+      "category": "AnimSequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Reload_Rifle_Ironsights",
+      "source": "AnimStarterPack via Ep04; Ep12 retarget only for PROFILE_NYRA",
+      "optional": true,
+      "replacement_contract": "Complete reload, 65 frames at 30 fps on the read-back Quinn asset. Use Local Space additive against same-profile Idle_Rifle_Ironsights frame zero. Disable root motion.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.sprint_fwd_rifle",
+      "name": "Sprint_Fwd_Rifle",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Sprint_Fwd_Rifle",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/Sprint_Fwd_Rifle (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Keep the forward sprint loop at Direction=0 and speed=800.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.walk_bwd_rifle_ironsights",
+      "name": "Walk_Bwd_Rifle_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Walk_Bwd_Rifle_Ironsights",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/Walk_Bwd_Rifle_Ironsights (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the Ep08 Bwd iron-sights walk loop and use it at both speed 200 and 600 at its matching direction.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.walk_fwd_rifle_ironsights",
+      "name": "Walk_Fwd_Rifle_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Walk_Fwd_Rifle_Ironsights",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/Walk_Fwd_Rifle_Ironsights (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the Ep08 Fwd iron-sights walk loop and use it at both speed 200 and 600 at its matching direction.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.walk_lt_rifle_ironsights",
+      "name": "Walk_Lt_Rifle_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Walk_Lt_Rifle_Ironsights",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/Walk_Lt_Rifle_Ironsights (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the Ep08 Lt iron-sights walk loop and use it at both speed 200 and 600 at its matching direction.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.anim.walk_rt_rifle_ironsights",
+      "name": "Walk_Rt_Rifle_Ironsights",
+      "category": "anim_sequence",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Walk_Rt_Rifle_Ironsights",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/Walk_Rt_Rifle_Ironsights (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the Ep08 Rt iron-sights walk loop and use it at both speed 200 and 600 at its matching direction.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.character.nyra_mesh",
+      "name": "nyra_skeletalmesh",
+      "category": "skeletal_mesh",
+      "ue_path": "/Game/Workshop/Characters/Nyra/nyra_skeletalmesh",
+      "source": "TWH02_ProjectFiles/source_art Taylor Whitsett/char/nyra/nyra_skeletalmesh.fbx",
+      "optional": true,
+      "replacement_contract": "Import against a new target skeleton. Supply T0 reference pose, the mapped limbs and spine, material section names, and matching textures.",
+      "used_by": [
+        "OPT01",
+        "OPT02",
+        "OPT03"
+      ]
+    },
+    {
+      "id": "opt.character.nyra_skeleton",
+      "name": "nyra_skeletalmesh_Skeleton",
+      "category": "skeleton",
+      "ue_path": "/Game/Workshop/Characters/Nyra/nyra_skeletalmesh_Skeleton",
+      "source": "TWH02_ProjectFiles/source_art Taylor Whitsett/char/nyra/nyra_skeletalmesh.fbx (generated on import)",
+      "optional": true,
+      "replacement_contract": "Bind all Nyra animation assets to this skeleton and preserve DefaultGroup.FullBody. Resolve its pelvis, root, spine, wrist and palm roles from PROFILE_NYRA.",
+      "used_by": [
+        "OPT01",
+        "OPT02",
+        "OPT03"
+      ]
+    },
+    {
+      "id": "opt.cloth.chaos_cloth_config",
+      "name": "ChaosClothConfig",
+      "category": "ChaosClothConfig (embedded)",
+      "ue_path": "/Game/Workshop/Characters/Nyra/nyra_skeletalmesh.nyra_skeletalmesh",
+      "source": "Ep11 mesh Clothing Data, instantiated when creating the cloth data, tuned in Cloth Configs",
+      "optional": true,
+      "replacement_contract": "Resolve the config in the selected embedded Clothing Data entry. Use the legacy skeletal-mesh Chaos Cloth schema and verify density, material constraints, attachments and collisions on the replacement garment.",
+      "used_by": [
+        "OPT03"
+      ]
+    },
+    {
+      "id": "opt.cloth.chaos_cloth_shared_sim_config",
+      "name": "ChaosClothSharedSimConfig",
+      "category": "ChaosClothSharedSimConfig (embedded)",
+      "ue_path": "/Game/Workshop/Characters/Nyra/nyra_skeletalmesh.nyra_skeletalmesh",
+      "source": "Ep11 Cloth Configs lists an embedded shared config, collapsed",
+      "optional": true,
+      "replacement_contract": "Resolve from the owning mesh's Clothing Data. Preserve compatible solver settings and verify on the replacement mesh. Course values are unobserved.",
+      "used_by": [
+        "OPT03"
+      ]
+    },
+    {
+      "id": "opt.cloth.nyra_skirt",
+      "name": "nyra_skirt",
+      "category": "ClothingAssetCommon (embedded)",
+      "ue_path": "/Game/Workshop/Characters/Nyra/nyra_skeletalmesh.nyra_skeletalmesh",
+      "source": "Ep11 Create Clothing Data from Section, initially nyra_skeletalmesh_Clothing, renamed and applied to LOD0 Section 4",
+      "optional": true,
+      "replacement_contract": "Path identifies the owning skeletal-mesh object. Resolve clothing data by display name inside it. Create on the replacement garment section, paint and verify its simulation vertex mask, remap render LODs as needed and point to the matching physics asset.",
+      "used_by": [
+        "OPT03"
+      ]
+    },
+    {
+      "id": "opt.ik.nyra_retargeter",
+      "name": "RTG_nyra_skeletalmesh",
+      "category": "ik_retargeter",
+      "ue_path": "/Game/Workshop/Characters/Nyra/RTG_nyra_skeletalmesh",
+      "source": "Ep09 S067–S080, created from IK_nyra_skeletalmesh",
+      "optional": true,
+      "replacement_contract": "Use the named Quinn-to-Nyra chain mappings, calibrated target retarget pose, target goal solver and copied source root motion.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.ik.nyra_rig",
+      "name": "IK_nyra_skeletalmesh",
+      "category": "ik_rig",
+      "ue_path": "/Game/Workshop/Characters/Nyra/IK_nyra_skeletalmesh",
+      "source": "Ep09 S031–S066 and S072, created from nyra_skeletalmesh",
+      "optional": true,
+      "replacement_contract": "Provide 21 target chains, C_COG_BIND_jnt pelvis and root_jnt Full Body IK root. Preserve two wrist and two toe-ball goals and solver bone overrides.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.ik.quinn_rig",
+      "name": "IK_SKM_Quinn_Simple",
+      "category": "ik_rig",
+      "ue_path": "/Game/Characters/Mannequins/Meshes/IK_SKM_Quinn_Simple",
+      "source": "Ep09 S029–S030, created from SKM_Quinn_Simple",
+      "optional": true,
+      "replacement_contract": "Retarget source rig with pelvis and Full Body IK. Preserve the 28 named source chains and four source goal names.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.material.m_ak47",
+      "name": "M_AK47",
+      "category": "Material",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Weapons/Materials/M_AK47",
+      "source": "Ep13 authored surface",
+      "optional": true,
+      "replacement_contract": "The AK-74 Element 0 AK74 uses this material. Bind the prop's UV-compatible BaseColor, Normal, Metallic and Roughness or substitute a self-contained material.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.material.mi_nyrabody",
+      "name": "MI_NyraBody",
+      "category": "material_instance",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Material/MI_NyraBody",
+      "source": "Ep09 M_Nyra material instance",
+      "optional": true,
+      "replacement_contract": "Bind mat_body and mat_body1. Retain body texture overrides and Use Alpha=false.",
+      "used_by": [
+        "OPT01",
+        "OPT03"
+      ]
+    },
+    {
+      "id": "opt.material.mi_nyraeyes",
+      "name": "MI_NyraEyes",
+      "category": "material_instance",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Material/MI_NyraEyes",
+      "source": "Ep09 M_Nyra material instance",
+      "optional": true,
+      "replacement_contract": "Bind cornea and mat_headAlpha. Retain head texture overrides and Use Alpha=true.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.material.mi_nyrahead",
+      "name": "MI_NyraHead",
+      "category": "material_instance",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Material/MI_NyraHead",
+      "source": "Ep09 M_Nyra material instance",
+      "optional": true,
+      "replacement_contract": "Bind mat_head. Retain head texture overrides and Use Alpha=false.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.material.nyra_material",
+      "name": "M_Nyra",
+      "category": "material",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Material/M_Nyra",
+      "source": "Ep09 S010–S025 material graph",
+      "optional": true,
+      "replacement_contract": "Masked Surface Default Lit master material. Preserve Diffuse, Specular and Normal texture parameters, Use Alpha=false, and the opacity mask switch. Keep Two Sided false for Ep09. Enable it for the Nyra cloth branch. Preserve compatibility with all three instances.",
+      "used_by": [
+        "OPT01",
+        "OPT03"
+      ]
+    },
+    {
+      "id": "opt.montage.am_fire_rifle_ironsights",
+      "name": "AM_Fire_Rifle_Ironsights",
+      "category": "AnimMontage",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Montage/AM_Fire_Rifle_Ironsights",
+      "source": "Ep12 generated from selected profile sequence",
+      "optional": true,
+      "replacement_contract": "DefaultGroup.UpperBody, Default section at zero, full-length segment at 1.0. Set Default as its own successor. Release stops this exact montage.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.montage.am_primary_attack_a_normal",
+      "name": "AM_Primary_Attack_A_Normal",
+      "category": "anim_montage",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Montage/AM_Primary_Attack_A_Normal",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/Countess/AM/AM_Primary_Attack_A_Normal (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the finished light montage. Use the Nyra A/B/RMB sequences and preserve the three light sections, FullBody slot and combo-window timing. Rebind notify montage references to Nyra.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.montage.am_reload_rifle_ironsights",
+      "name": "AM_Reload_Rifle_Ironsights",
+      "category": "AnimMontage",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Montage/AM_Reload_Rifle_Ironsights",
+      "source": "Ep12 generated from selected profile sequence",
+      "optional": true,
+      "replacement_contract": "DefaultGroup.UpperBody, Default section at zero, full-length segment at 1.0. Leave Default without a successor. Preserve completion/interruption handling.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.montage.am_roll_idlefwd",
+      "name": "AM_Roll_IdleFwd",
+      "category": "anim_montage",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Montage/AM_Roll_IdleFwd",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/AM/AM_Roll_IdleFwd (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the finished roll montage. Use the Nyra A_Roll_IdleFwd sequence in DefaultGroup.FullBody and preserve the Default section and root motion.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.montage.am_secondary_attack_a",
+      "name": "AM_Secondary_Attack_A",
+      "category": "anim_montage",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Animation/Montage/AM_Secondary_Attack_A",
+      "source": "/Game/Workshop/Characters/Quinn/Animation/Countess/AM/AM_Secondary_Attack_A (retargeted with RTG_nyra_skeletalmesh)",
+      "optional": true,
+      "replacement_contract": "Retarget the finished heavy montage. Use the Nyra Q/E sequences and preserve the two heavy sections, FullBody slot and combo-window timing. Rebind notify montage references to Nyra.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "name": "nyra_skeletalmesh_SecondaryOverride_Physics",
+      "category": "PhysicsAsset",
+      "ue_path": "/Game/Workshop/Characters/Nyra/nyra_skeletalmesh_SecondaryOverride_Physics",
+      "source": "OPT03 AnimGraph alternative, duplicated from the Ep11 Physics Asset after fitting",
+      "replacement_contract": "Optional same-skeleton RigidBody node override. Set only the nine intended ribbon bodies to Simulated, put the anchor and all retained obstacles in Kinematic, and verify the pair table. Keep the node override separate from the assigned mesh and cloth collision asset.",
+      "id": "opt.physics.nyra_secondary_override",
+      "optional": true,
+      "used_by": [
+        "OPT03"
+      ]
+    },
+    {
+      "id": "opt.physics.nyra_skeletalmesh_physics",
+      "name": "nyra_skeletalmesh_Physics",
+      "category": "PhysicsAsset",
+      "ue_path": "/Game/Workshop/Characters/Nyra/nyra_skeletalmesh_Physics",
+      "source": "Ep10 Create and Assign, then modified in Ep11 for head ribbons and cloth",
+      "optional": true,
+      "replacement_contract": "Create on the replacement mesh, fit body primitives and joint frames to its bones, and verify its collision table. Assign to the mesh for the course driver and explicitly select it as the cloth collision source.",
+      "used_by": [
+        "OPT02",
+        "OPT03"
+      ]
+    },
+    {
+      "id": "opt.prop.ak_74",
+      "name": "AK-74",
+      "category": "StaticMesh",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Weapons/AK-74",
+      "source": "Course source_art/char/nyra/weapons/AK-74.fbx in the import dialog; manual pack path weapons/ak47/AK-74.fbx",
+      "optional": true,
+      "replacement_contract": "Cosmetic rifle role. A distinct static mesh may replace the course FBX with no animation changes. Preserve AK-74 component name, Element 0, R_hand_socket, and refit the grip to the replacement pivot.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.prop.nyra_knife",
+      "name": "nyra_knife",
+      "category": "StaticMesh",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Weapons/nyra_knife",
+      "source": "Course source art, weapons/nyra/nyra_knife.fbx according to manual",
+      "optional": true,
+      "replacement_contract": "Cosmetic blade role. Replace with a static mesh attached to L_hand_socket and refit its pivot. Keep the component name. Course Element 0 mat_body uses MI_NyraBody; PROFILE_DEFAULT assigns M_BladeFallback or the replacement's own material.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.prop.nyra_sword",
+      "name": "nyra_sword",
+      "category": "StaticMesh",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Weapons/nyra_sword",
+      "source": "Course source art, weapons/nyra/nyra_sword.fbx according to manual",
+      "optional": true,
+      "replacement_contract": "Cosmetic blade role. Replace with a static mesh attached to R_hand_socket and refit its pivot. Keep the component name. Course Element 0 mat_body uses MI_NyraBody; PROFILE_DEFAULT assigns M_BladeFallback or the replacement's own material.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.texture.ak_74hp_material_001_basecolor",
+      "name": "AK-74HP_Material_001_BaseColor",
+      "category": "Texture2D",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Weapons/Materials/Textures/AK-74HP_Material_001_BaseColor",
+      "source": "Course source art, weapons/ak47/textures/AK-74HP_Material.001_BaseColor.1001.png",
+      "optional": true,
+      "replacement_contract": "Color RGB to Base Color, UV0. Replace together with M_AK47 if the replacement mesh uses a different atlas.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.texture.ak_74hp_material_001_metallic",
+      "name": "AK-74HP_Material_001_Metallic",
+      "category": "Texture2D",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Weapons/Materials/Textures/AK-74HP_Material_001_Metallic",
+      "source": "Course source art, weapons/ak47/textures/AK-74HP_Material.001_Metallic.1001.png",
+      "optional": true,
+      "replacement_contract": "Grayscale RGB to Metallic as shown. If packed, explicitly select the intended scalar channel. Replace together with M_AK47 if the replacement mesh uses a different atlas.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.texture.ak_74hp_material_001_normal",
+      "name": "AK-74HP_Material_001_Normal",
+      "category": "Texture2D",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Weapons/Materials/Textures/AK-74HP_Material_001_Normal",
+      "source": "Course source art, weapons/ak47/textures/AK-74HP_Material.001_Normal.1001.png",
+      "optional": true,
+      "replacement_contract": "Tangent-space normal RGB to Normal, UV0. Use Normal sampling with normal-map compression. Replace together with M_AK47 if the replacement mesh uses a different atlas.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.texture.ak_74hp_material_001_roughness",
+      "name": "AK-74HP_Material_001_Roughness",
+      "category": "Texture2D",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Weapons/Materials/Textures/AK-74HP_Material_001_Roughness",
+      "source": "Course source art, weapons/ak47/textures/AK-74HP_Material.001_Roughness.1001.png",
+      "optional": true,
+      "replacement_contract": "Grayscale RGB to Roughness as shown. If packed, explicitly select the intended scalar channel. Replace together with M_AK47 if the replacement mesh uses a different atlas.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.texture.body_d",
+      "name": "body_d",
+      "category": "texture2d",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Material/Textures/body_d",
+      "source": "TWH02_ProjectFiles/source_art Taylor Whitsett/char/nyra/textures/body_d.tga",
+      "optional": true,
+      "replacement_contract": "Supply body base-color RGB. Match the mesh UVs.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.texture.body_n",
+      "name": "body_n",
+      "category": "texture2d",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Material/Textures/body_n",
+      "source": "TWH02_ProjectFiles/source_art Taylor Whitsett/char/nyra/textures/body_n.tga",
+      "optional": true,
+      "replacement_contract": "Supply the matching tangent-space normals and import with normal-map handling. Match the mesh UVs.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.texture.body_s",
+      "name": "body_s",
+      "category": "texture2d",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Material/Textures/body_s",
+      "source": "TWH02_ProjectFiles/source_art Taylor Whitsett/char/nyra/textures/body_s.tga",
+      "optional": true,
+      "replacement_contract": "Supply the specular map sampled via RGB. Match the mesh UVs.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.texture.head_d",
+      "name": "head_d",
+      "category": "texture2d",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Material/Textures/head_d",
+      "source": "TWH02_ProjectFiles/source_art Taylor Whitsett/char/nyra/textures/head_d.tga",
+      "optional": true,
+      "replacement_contract": "Supply head base-color RGB with intact alpha for eyelashes and cornea. Match the mesh UVs.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.texture.head_n",
+      "name": "head_n",
+      "category": "texture2d",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Material/Textures/head_n",
+      "source": "TWH02_ProjectFiles/source_art Taylor Whitsett/char/nyra/textures/head_n.tga",
+      "optional": true,
+      "replacement_contract": "Supply the matching tangent-space normals and import with normal-map handling. Match the mesh UVs.",
+      "used_by": [
+        "OPT01"
+      ]
+    },
+    {
+      "id": "opt.texture.head_s",
+      "name": "head_s",
+      "category": "texture2d",
+      "ue_path": "/Game/Workshop/Characters/Nyra/Material/Textures/head_s",
+      "source": "TWH02_ProjectFiles/source_art Taylor Whitsett/char/nyra/textures/head_s.tga",
+      "optional": true,
+      "replacement_contract": "Supply the specular map sampled via RGB. Match the mesh UVs.",
+      "used_by": [
+        "OPT01"
+      ]
+    }
+  ]
+}
